@@ -1,0 +1,37 @@
+{
+  "python": [
+    { "id": "py-1", "type": "mcq", "prompt": "What does len([1, 2, 3]) return?", "options": ["2", "3", "6", "Error"], "answer": "3" },
+    { "id": "py-2", "type": "code", "prompt": "Fill in the blank so this prints 5:\nx = 2 + ___\nprint(x)", "answer": "3" },
+    { "id": "py-3", "type": "mcq", "prompt": "Which keyword defines a function in Python?", "options": ["func", "def", "function", "lambda"], "answer": "def" },
+    { "id": "py-4", "type": "mcq", "prompt": "What is the type of 3.14 in Python?", "options": ["int", "float", "double", "decimal"], "answer": "float" },
+    { "id": "py-5", "type": "code", "prompt": "Fix the indentation error, what should replace ___ (number of spaces, digit only)?\nif True:\n___print('hi')", "answer": "4" }
+  ],
+  "javascript": [
+    { "id": "js-1", "type": "mcq", "prompt": "Which keyword declares a block-scoped variable?", "options": ["var", "let", "def", "static"], "answer": "let" },
+    { "id": "js-2", "type": "code", "prompt": "Fill in the blank so this logs 'hi':\nconsole.___('hi')", "answer": "log" },
+    { "id": "js-3", "type": "mcq", "prompt": "What does '5' + 3 evaluate to?", "options": ["8", "'53'", "NaN", "Error"], "answer": "'53'" },
+    { "id": "js-4", "type": "mcq", "prompt": "Which array method adds an item to the end?", "options": ["push()", "pop()", "shift()", "unshift()"], "answer": "push()" },
+    { "id": "js-5", "type": "code", "prompt": "Fill in the blank for an arrow function that returns x*2:\nconst double = x ___ x * 2", "answer": "=>" }
+  ],
+  "java": [
+    { "id": "jv-1", "type": "mcq", "prompt": "Which keyword creates a new object?", "options": ["new", "create", "make", "init"], "answer": "new" },
+    { "id": "jv-2", "type": "mcq", "prompt": "What is the entry point method signature?", "options": ["void main()", "public static void main(String[] args)", "def main()", "int main()"], "answer": "public static void main(String[] args)" },
+    { "id": "jv-3", "type": "code", "prompt": "Fill in the blank for a class declaration:\n___ class Dog { }", "answer": "public" },
+    { "id": "jv-4", "type": "mcq", "prompt": "Which keyword prevents a class from being subclassed?", "options": ["static", "final", "private", "const"], "answer": "final" }
+  ],
+  "cpp": [
+    { "id": "cpp-1", "type": "mcq", "prompt": "Which operator allocates memory on the heap?", "options": ["malloc", "new", "alloc", "heap"], "answer": "new" },
+    { "id": "cpp-2", "type": "mcq", "prompt": "Which symbol declares a pointer?", "options": ["&", "*", "#", "@"], "answer": "*" },
+    { "id": "cpp-3", "type": "code", "prompt": "Fill in the blank to free heap memory pointed to by p:\n___ p;", "answer": "delete" }
+  ],
+  "sql": [
+    { "id": "sql-1", "type": "mcq", "prompt": "Which clause filters rows before grouping?", "options": ["HAVING", "WHERE", "GROUP BY", "ORDER BY"], "answer": "WHERE" },
+    { "id": "sql-2", "type": "code", "prompt": "Fill in the blank to select all columns from table users:\nSELECT ___ FROM users;", "answer": "*" },
+    { "id": "sql-3", "type": "mcq", "prompt": "Which JOIN returns unmatched rows from both tables?", "options": ["INNER JOIN", "LEFT JOIN", "FULL OUTER JOIN", "CROSS JOIN"], "answer": "FULL OUTER JOIN" }
+  ],
+  "web": [
+    { "id": "web-1", "type": "mcq", "prompt": "Which tag defines the largest heading?", "options": ["<h6>", "<head>", "<h1>", "<title>"], "answer": "<h1>" },
+    { "id": "web-2", "type": "code", "prompt": "Fill in the blank to set text color in CSS:\n___: red;", "answer": "color" },
+    { "id": "web-3", "type": "mcq", "prompt": "Which CSS property controls spacing outside an element's border?", "options": ["padding", "margin", "gap", "border"], "answer": "margin" }
+  ]
+}

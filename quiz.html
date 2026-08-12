@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Quiz — AI Code Tutors</title>
+<link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+<div class="wrap">
+  <div class="topbar">
+    <a class="brand" href="/"><span class="dot"></span> AI Code Tutors</a>
+    <a class="btn btn-ghost btn-sm" id="backLink" href="#">← Back to teacher</a>
+  </div>
+
+  <div class="quiz-panel" id="quizPanel">
+    <div class="section-label">// code-check</div>
+    <div class="quiz-head">
+      <h2 class="section-title" style="margin:0" id="quizTitle">Loading quiz…</h2>
+    </div>
+    <div class="progress-track"><span id="progressBar" style="width:0%"></span></div>
+    <div id="questionList"></div>
+    <button class="btn btn-primary" id="submitBtn" type="button">Check my answers</button>
+    <div id="resultBanner"></div>
+  </div>
+</div>
+
+<script src="/js/quiz.js"></script>
+</body>
+</html>

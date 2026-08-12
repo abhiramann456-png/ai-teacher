@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Teacher room — AI Code Tutors</title>
+<link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+<div class="wrap">
+  <div class="topbar">
+    <a class="brand" href="/"><span class="dot"></span> AI Code Tutors</a>
+    <a class="btn btn-ghost btn-sm" id="quizLink" href="#">Take a quiz →</a>
+  </div>
+
+  <div class="room" id="room" style="display:none">
+    <div class="avatar-panel">
+      <div class="avatar-frame" id="avatarFrame">
+        <div class="avatar-glyph-big" id="avatarGlyph"></div>
+        <div class="avatar-status" id="avatarStatus">idle — waiting for your message</div>
+      </div>
+      <div>
+        <div class="avatar-name" id="teacherName"></div>
+        <div class="avatar-lang" id="teacherLang"></div>
+      </div>
+      <div class="voice-controls">
+        <button class="mic-btn" id="micBtn">🎙️ Talk instead of type</button>
+      </div>
+      <div class="prompt-bar" style="justify-content:center">
+        <span id="speechSupport" style="font-size:0.72rem">checking mic support…</span>
+      </div>
+    </div>
+
+    <div class="chat-panel">
+      <div class="chat-log" id="chatLog"></div>
+      <form class="chat-input-row" id="chatForm">
+        <input type="text" id="chatInput" placeholder="Ask your teacher anything…" autocomplete="off" />
+        <button class="btn btn-primary btn-sm" type="submit">Send</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<script src="/js/teacher.js"></script>
+</body>
+</html>
